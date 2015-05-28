@@ -1,5 +1,5 @@
 
-## Derive scheduler
+## Custom VM scheduling
 
 For implementing scheduler in DISSECT-CF one should extend the `Scheduler` class. It has a `scheduleQueued` method which is invoked in the following cases:
 * one of the physical machines of the parent IaaS service changes its power state,
