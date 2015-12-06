@@ -1,5 +1,8 @@
 ### Development related
 
+### Where is the javadoc documentation of the simulator?
+- It is located at the simulator's github pages on the following site: [javadoc](http://kecskemeti.github.io/dissect-cf/).
+
 #### Where is the queue management handled in the stock VM schedulers?
 - The [`Scheduler`](https://github.com/kecskemeti/dissect-cf/blob/master/src/main/java/hu/mta/sztaki/lpds/cloud/simulator/iaas/vmscheduling/Scheduler.java) class itself adds to the queue (see the `scheduleVMRequest()` function) and offers removal functionalities (through the `manageQueueRemoval` functions) as well.
 - While the new entries in the queue are automatically added, their removal must be done by the subclasses of the `Scheduler` - in their `scheduleQueued` function.
